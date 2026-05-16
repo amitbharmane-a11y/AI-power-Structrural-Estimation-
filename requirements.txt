@@ -1,0 +1,17 @@
+streamlit
+fastapi
+uvicorn
+python-multipart
+opencv-python
+easyocr
+google-genai
+groq
+openpyxl
+pandas
+numpy
+pillow
+python-dotenv
+requests
+pymupdf
+pypdfium2
+shapely
